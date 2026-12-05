@@ -1,1 +1,19 @@
-{"id":"20261202092355","url":"https://github.com/sdras/badumching","title":"GitHub - sdras/badumching: My own little weekly productivity app · GitHub","annotation":"","tags":["Productivity","tools","software"],"saved_at":"2026-12-02T09:23:55-0500","domain":null,"og":null,"enriched_at":null}
+{
+  "id": "20261202092355",
+  "url": "https://github.com/sdras/badumching",
+  "title": "GitHub - sdras/badumching: My own little weekly productivity app · GitHub",
+  "annotation": "",
+  "tags": [
+    "Productivity",
+    "tools",
+    "software"
+  ],
+  "saved_at": "2026-12-02T09:23:55-0500",
+  "domain": "github.com",
+  "og": {
+    "title": "GitHub - sdras/badumching: My own little weekly productivity app",
+    "description": "My own little weekly productivity app. Contribute to sdras/badumching development by creating an account on GitHub.",
+    "image": "https://opengraph.githubassets.com/ee61ad4499148130f8d7ac9ad92dd4e478a19ad1888ce11bdb37552314c04a24/sdras/badumching"
+  },
+  "enriched_at": "2026-12-05T14:00:55.854335+00:00"
+}
