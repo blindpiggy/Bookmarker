@@ -1,1 +1,17 @@
-{"id":"20261209075155","url":"https://processwire.com/","title":"ProcessWire: An open source CMS with a powerful API","annotation":"","tags":["Cms"],"saved_at":"2026-12-09T07:51:55-0500","domain":null,"og":null,"enriched_at":null}
+{
+  "id": "20261209075155",
+  "url": "https://processwire.com/",
+  "title": "ProcessWire: An open source CMS with a powerful API",
+  "annotation": "",
+  "tags": [
+    "Cms"
+  ],
+  "saved_at": "2026-12-09T07:51:55-0500",
+  "domain": "processwire.com",
+  "og": {
+    "title": "ProcessWire: An open source CMS with a powerful API",
+    "description": "ProcessWire is a free PHP open source CMS with a great API built to save you time and make development fun at any scale.",
+    "image": "https://processwire.com/site/favicon/social.jpg"
+  },
+  "enriched_at": "2026-12-10T16:21:49.021053+00:00"
+}
