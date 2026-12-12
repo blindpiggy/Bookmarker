@@ -1,1 +1,18 @@
-{"id":"20261211205127","url":"https://cydstumpel.nl/","title":"Cyd Stumpel | Portfolio","annotation":"","tags":["Portfolio","webdev"],"saved_at":"2026-12-11T20:51:27-0500","domain":null,"og":null,"enriched_at":null}
+{
+  "id": "20261211205127",
+  "url": "https://cydstumpel.nl/",
+  "title": "Cyd Stumpel | Portfolio",
+  "annotation": "",
+  "tags": [
+    "Portfolio",
+    "webdev"
+  ],
+  "saved_at": "2026-12-11T20:51:27-0500",
+  "domain": "cydstumpel.nl",
+  "og": {
+    "title": "Cyd Stumpel | Portfolio",
+    "description": "I’m a parttime teacher and an award winning independent creative developer, with over nine years experience.",
+    "image": "https://cydstumpel.nl/wp-content/uploads/2026/12/share-image.jpg"
+  },
+  "enriched_at": "2026-12-12T19:00:01.040443+00:00"
+}
