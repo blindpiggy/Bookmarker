@@ -1,1 +1,19 @@
-{"id":"20261214144613","url":"https://www.flickr.com/photos/bryce/58299511/","title":"Flickr User Model, v0.3 | Or &quot;Camel&#x27;s Back Broken.&quot; I like t… | Flickr","annotation":"","tags":["mental model","flickr","system"],"saved_at":"2026-12-14T14:46:13-0500","domain":null,"og":null,"enriched_at":null}
+{
+  "id": "20261214144613",
+  "url": "https://www.flickr.com/photos/bryce/58299511/",
+  "title": "Flickr User Model, v0.3 | Or &quot;Camel&#x27;s Back Broken.&quot; I like t… | Flickr",
+  "annotation": "",
+  "tags": [
+    "mental model",
+    "flickr",
+    "system"
+  ],
+  "saved_at": "2026-12-14T14:46:13-0500",
+  "domain": "flickr.com",
+  "og": {
+    "title": "Flickr User Model, v0.3",
+    "description": "Or \"Camel's Back Broken.\" I like this last version, I really do, but I think there are a couple of misteps. I'd be really interested in what you think.. Leave a comment or (even better) a note and let's give this version a good community critique. I have some thoughts I'll post to Soldier Ant in a couple of days.",
+    "image": "https://live.staticflickr.com/24/58299511_2bcff18db2_b.jpg"
+  },
+  "enriched_at": "2026-12-14T19:47:49.503697+00:00"
+}
