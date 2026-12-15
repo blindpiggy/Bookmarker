@@ -1,1 +1,19 @@
-{"id":"20261214182502","url":"https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html?unlocked_article_code=1.X1E.e15Q.sFngK0JCWV1_","title":"Opinion | I Enrolled an A.I. Agent in College. It Just Graduated. - The New York Times","annotation":"","tags":["Ai","university","education"],"saved_at":"2026-12-14T18:25:02-0500","domain":null,"og":null,"enriched_at":null}
+{
+  "id": "20261214182502",
+  "url": "https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html?unlocked_article_code=1.X1E.e15Q.sFngK0JCWV1_",
+  "title": "Opinion | I Enrolled an A.I. Agent in College. It Just Graduated. - The New York Times",
+  "annotation": "",
+  "tags": [
+    "Ai",
+    "university",
+    "education"
+  ],
+  "saved_at": "2026-12-14T18:25:02-0500",
+  "domain": "nytimes.com",
+  "og": {
+    "title": null,
+    "description": null,
+    "image": null
+  },
+  "enriched_at": "2026-12-15T04:22:49.585996+00:00"
+}
