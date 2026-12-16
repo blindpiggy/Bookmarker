@@ -1,1 +1,18 @@
-{"id":"20261216134258","url":"https://karakeep.com/","title":"Karakeep - The Bookmark Everything App | Save, Organize & Tag with AI","annotation":"","tags":["Bookmarking","tool"],"saved_at":"2026-12-16T13:42:58-0500","domain":null,"og":null,"enriched_at":null}
+{
+  "id": "20261216134258",
+  "url": "https://karakeep.com/",
+  "title": "Karakeep - The Bookmark Everything App | Save, Organize & Tag with AI",
+  "annotation": "",
+  "tags": [
+    "Bookmarking",
+    "tool"
+  ],
+  "saved_at": "2026-12-16T13:42:58-0500",
+  "domain": "karakeep.com",
+  "og": {
+    "title": "Karakeep - The Bookmark Everything App | Save, Organize & Tag with AI",
+    "description": "Open-source, self-hostable bookmark manager for links, notes, images, and PDFs. Organize with AI tagging, full-text and semantic search, on web and mobile.",
+    "image": "https://karakeep.com/og-image.jpg"
+  },
+  "enriched_at": "2026-12-16T18:48:13.776370+00:00"
+}
