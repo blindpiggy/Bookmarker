@@ -1,1 +1,19 @@
-{"id":"20261217123829","url":"https://ordinaryabundance.com/","title":"Ordinary Abundance","annotation":"","tags":["Life","gratitude","essay"],"saved_at":"2026-12-17T12:38:29-0500","domain":null,"og":null,"enriched_at":null}
+{
+  "id": "20261217123829",
+  "url": "https://ordinaryabundance.com/",
+  "title": "Ordinary Abundance",
+  "annotation": "",
+  "tags": [
+    "Life",
+    "gratitude",
+    "essay"
+  ],
+  "saved_at": "2026-12-17T12:38:29-0500",
+  "domain": "ordinaryabundance.com",
+  "og": {
+    "title": "Ordinary Abundance",
+    "description": "A walk through a modern apartment, through the eyes of the people for whom everything in it was new.",
+    "image": "https://ordinaryabundance.com/assets/abundance-room-v8.jpg"
+  },
+  "enriched_at": "2026-12-17T17:38:55.326068+00:00"
+}
