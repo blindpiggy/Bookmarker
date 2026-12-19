@@ -1,1 +1,18 @@
-{"id":"20261219124343","url":"https://maggieappleton.com/planning-agents?ref=sidebar","title":"Planning with Agents: Divided Worlds, Boundary Objects, and Thicker Interfaces","annotation":"","tags":["Ai","collaboration "],"saved_at":"2026-12-19T12:43:43-0500","domain":null,"og":null,"enriched_at":null}
+{
+  "id": "20261219124343",
+  "url": "https://maggieappleton.com/planning-agents?ref=sidebar",
+  "title": "Planning with Agents: Divided Worlds, Boundary Objects, and Thicker Interfaces",
+  "annotation": "",
+  "tags": [
+    "Ai",
+    "collaboration "
+  ],
+  "saved_at": "2026-12-19T12:43:43-0500",
+  "domain": "maggieappleton.com",
+  "og": {
+    "title": "Planning with Agents: Divided Worlds, Boundary Objects, and Thicker Interfaces",
+    "description": "Why we need richer, thicker interfaces and better boundary objects for collaborative planning with agents",
+    "image": "https://maggieappleton.com/og/planning-agents.png"
+  },
+  "enriched_at": "2026-12-19T17:44:26.491662+00:00"
+}
