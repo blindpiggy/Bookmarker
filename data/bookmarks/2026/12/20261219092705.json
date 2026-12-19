@@ -1,1 +1,20 @@
-{"id":"20261219092705","url":"https://gomakethings.com/guides/mending/","title":"Visible Mending | Go Make Things","annotation":"","tags":["Recycle","circular economy","mending","darning"],"saved_at":"2026-12-19T09:27:05-0500","domain":null,"og":null,"enriched_at":null}
+{
+  "id": "20261219092705",
+  "url": "https://gomakethings.com/guides/mending/",
+  "title": "Visible Mending | Go Make Things",
+  "annotation": "",
+  "tags": [
+    "Recycle",
+    "circular economy",
+    "mending",
+    "darning"
+  ],
+  "saved_at": "2026-12-19T09:27:05-0500",
+  "domain": "gomakethings.com",
+  "og": {
+    "title": "Visible Mending",
+    "description": "A beautiful way to repair damaged clothes and textiles.",
+    "image": "https://gomakethings.com/img/og.png"
+  },
+  "enriched_at": "2026-12-19T15:57:57.290195+00:00"
+}
