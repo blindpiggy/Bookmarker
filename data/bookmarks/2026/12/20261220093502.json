@@ -1,1 +1,18 @@
-{"id":"20261220093502","url":"https://handy.computer/","title":"Handy","annotation":"","tags":["Accessibility","tools"],"saved_at":"2026-12-20T09:35:02-0500","domain":null,"og":null,"enriched_at":null}
+{
+  "id": "20261220093502",
+  "url": "https://handy.computer/",
+  "title": "Handy",
+  "annotation": "",
+  "tags": [
+    "Accessibility",
+    "tools"
+  ],
+  "saved_at": "2026-12-20T09:35:02-0500",
+  "domain": "handy.computer",
+  "og": {
+    "title": "Handy",
+    "description": "Handy is a cross platform, open-source, speech-to-text application for your computer",
+    "image": "https://handy.computer/og-banner.png"
+  },
+  "enriched_at": "2026-12-20T14:35:33.519205+00:00"
+}
