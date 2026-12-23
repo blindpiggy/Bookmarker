@@ -1,1 +1,19 @@
-{"id":"20261222192223","url":"https://paulirish.github.io/chromatype/?2#","title":"ChromaType: syntax highlighting baked into the font","annotation":"","tags":["fonts","typography","code"],"saved_at":"2026-12-22T19:22:23-0500","domain":null,"og":null,"enriched_at":null}
+{
+  "id": "20261222192223",
+  "url": "https://paulirish.github.io/chromatype/?2#",
+  "title": "ChromaType: syntax highlighting baked into the font",
+  "annotation": "",
+  "tags": [
+    "fonts",
+    "typography",
+    "code"
+  ],
+  "saved_at": "2026-12-22T19:22:23-0500",
+  "domain": "paulirish.github.io",
+  "og": {
+    "title": "ChromaType: syntax highlighting baked into the font",
+    "description": "Zero-JS syntax highlighting baked straight into any monospace font using OpenType COLR/CPAL/GSUB. Works in pre, code, and live textarea.",
+    "image": "https://paulirish.github.io/chromatype/og-image.png?v=2"
+  },
+  "enriched_at": "2026-12-23T13:16:52.995499+00:00"
+}
